@@ -627,5 +627,3 @@ loadImages(() => {
     ctx.drawImage(imgs.background, 0, 0, CANVAS_SIZE, CANVAS_SIZE);
   }
 });
-
-//git test
